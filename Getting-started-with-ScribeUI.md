@@ -1,5 +1,12 @@
 # Getting started with ScribeUI
 
+- [Before you start](#before-you-start)
+- [Creating your first workspace](#creating-your-first-workspace)
+- [The Manager](#the-manager)
+	- [Creating a map](#creating-a-map)
+- [The Editor](#the-editor)
+- [The File Browser](#the-file-browser)
+
 ## Before you start
 
 If you haven't installed ScribeUI yet, see [this guide](https://github.com/mapgears/scribeui/blob/master/README.markdown) first. 
@@ -8,7 +15,7 @@ If you haven't installed ScribeUI yet, see [this guide](https://github.com/mapge
 
 Workspaces could be compared to projects in other development environments. They can contain multiple maps and points of interest. You will need to create one in order to use ScribeUI.
 
-To access ScribeUI, open your web browser and go to the address where is is running, which is 127.0.0.1 by default. You should see this on your screen:
+To access ScribeUI, open your web browser and go to the address where it is running, which is 127.0.0.1 by default. You should see this on your screen:
 
 ![Workspaces](https://cloud.githubusercontent.com/assets/2997638/7813993/252a37de-038d-11e5-926c-09892fcc037e.png)
 
@@ -55,7 +62,7 @@ Under the preview of the map, you will find seven options:
 
 Press on **Open map** to open your new map. You should see a map of the world. On the bottom right of the screen, the **Points of interest** dropdown should now be usable. You can add a shortcut to your current view by pressing the **+** button in the dropdown, and remove the selected point of interest by pressing the **-** button.
 
-### Editing a map
+## The Editor
 
 With your map open, you can now access the **Editor** tab, the second tab located in the upper left corner of your screen. In this interface, you will be able to modify the map:
 
@@ -74,7 +81,7 @@ On the top left, there are two dropdown menus. In the first one, you have these 
 
 The second dropdown contains the layers in the map. The tool button next to it lets you change the order of the layers, as well as add or remove a layer.
 
-### The file browser
+## The File Browser
 
 The third tab in the upper left corner is the **Browse tab**. You can access it when a map is opened:
 
