@@ -12,7 +12,7 @@ To access ScribeUI, open your web browser and go to the address where is is runn
 
 ![Workspaces](https://cloud.githubusercontent.com/assets/2997638/7813993/252a37de-038d-11e5-926c-09892fcc037e.png)
 
-The _default_ workspace contains some examples. Its password is "default". It is recommended that you don't change anything in this workspace.
+The _default_ workspace contains the map templates. Its password is "default". It is recommended that you don't change anything in this workspace, unless you want to add templates.
 
 Instead, press on **Create workspace** to create a new workspace. A popup will ask you for a name and a password. Enter the name you want to give to your workspace, a password if you want one, then press **Create**.
 
@@ -57,3 +57,27 @@ Press on **Open map** to open your new map. You should see a map of the world. O
 
 ### Editing a map
 
+With your map open, you can now access the **Editor** tab, the second tab located in the upper left corner of your screen. In this interface, you will be able to modify the map:
+
+![Editor view](https://cloud.githubusercontent.com/assets/2997638/7818924/8c101706-03ac-11e5-890f-d1aab19dbef4.png)
+
+On the top left, there are two dropdown menus. In the first one, you have these options:
+
+* **Groups**: These are the layers of the map. If selected, the left part of the screen will only show the layer selected in the second dropdown. Otherwise, the layer selected will appear in the bottom left corner of the screen.
+* **Map**: This section is the Map section of a regular Mapfile. If the active map has been set to use the Scribe syntax, the code in the editor will also use that syntax. This is true for every option. 
+* **Variables**: The Scribe variables. This section will be empty if the map wasn't set to use the Scribe syntax since regular mapfiles do not have variables.
+* **Scales**: The numerical values for every scale level.
+* **Symbols**: The symbols definition file.
+* **Fonts**: The fonts to be used with the map.
+* **Projection**: The projection(s) to be used with the map.
+* **ReadMe**: You can fill this file with useful information about the map.
+
+The second dropdown contains the layers in the map. The tool button next to it lets you change the order of the layers, as well as add or remove a layer.
+
+### The file browser
+
+The third tab in the upper left corner is the **Browse tab**. You can access it when a map is opened:
+
+![Browser](https://cloud.githubusercontent.com/assets/2997638/7819547/7df6805c-03b0-11e5-888c-40903e208d3b.png)
+
+This viewer is useful to check if any file is missing or to do simple modifications. For more informations on how to use this file browser, see the [elFinder wiki](https://github.com/Studio-42/elFinder/wiki)
