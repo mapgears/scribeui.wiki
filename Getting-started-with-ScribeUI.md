@@ -42,7 +42,7 @@ If you press on the **+** button at the bottom of the screen, two more options w
 
 When you're done, press on the **Create** button to create the map. It will now appear on the left part of the screen. Press on its thumbnail to show a preview and a few options:
 
-[Previewing a map](https://cloud.githubusercontent.com/assets/2997638/7815856/fa0c75a6-0398-11e5-8fca-2cdabd2c56f1.png)
+![Previewing a map](https://cloud.githubusercontent.com/assets/2997638/7815856/fa0c75a6-0398-11e5-8fca-2cdabd2c56f1.png)
 
 Under the preview of the map, you will find seven options:
  * **Open map**: Opens the map in the right side of the screen, allows using the **Editor** and **Browse** tabs
