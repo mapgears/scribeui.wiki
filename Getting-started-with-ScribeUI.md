@@ -18,3 +18,26 @@ Instead, press on **Create workspace** to create a new workspace. A popup will a
 
 You will now see your workspace in the dropdown menu where _default_ was written earlier. To delete the selected workspace, press on **Delete Workspace**. To access it, press on **Open Workspace**.
 
+## The Manager
+
+After you've logged in to your new workspace, you will see this:
+
+![Manager](https://cloud.githubusercontent.com/assets/2997638/7815185/ec6cbeb4-0394-11e5-8fc3-254c842396b3.png)
+
+This is the **Manager** tab, where you will find and create the maps in your workspace. On the upper left corner of the screen, there are two other tabs, **Editor** and **Browse**. These tabs won't be useful without a map, so they will be described later. On the upper right corner of the screen, there is a dropdown menu with the workspace's name. To return to the login screen, press on your workspace's name then **Logout**. On the bottom right, there is a dropdown menu. This is the **Points of View**, which will also be described after we have a map.
+
+### Creating a map
+
+Press on the **New Map** button on the left side of the screen to create a map. A popup will open: 
+
+![Creating a new map](https://cloud.githubusercontent.com/assets/2997638/7815407/26e82d02-0396-11e5-8c41-6f718649e208.png)
+
+The **Name** field is where you enter the map's name. The **Type** dropdown will give you two choices:
+ * **Scribe** will create a map using the Scribe syntax
+ * **Standard** will use the regular Mapfile syntax
+
+Leave the **Template** field with _default_, and you can add text in the **Description** field if you want.
+
+If you press on the **+** button at the bottom of the screen, two more options will appear. **Workspace** lets you select which workspace you want to add the map to, and **Password** sets a password to the map.
+
+When you're done, press on the **Create** button to create the map.
