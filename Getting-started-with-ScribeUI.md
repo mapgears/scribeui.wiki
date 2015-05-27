@@ -45,7 +45,7 @@ The **Name** field is where you enter the map's name. The **Type** dropdown will
 
 Leave the **Template** field with _default_, and you can add text in the **Description** field if you want.
 
-If you press on the **+** button at the bottom of the screen, two more options will appear. **Workspace** lets you select which workspace you want to add the map to, and **Password** sets a password to the map.
+If you press on the **+** button at the bottom of the screen, two more options will appear. **Workspace** lets you select a workspace other than _default_ to select your template from, and password is the **Password** to that workspace if there is one.
 
 When you're done, press on the **Create** button to create the map. It will now appear on the left part of the screen. Press on its thumbnail to show a preview and a few options:
 
