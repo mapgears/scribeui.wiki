@@ -48,7 +48,7 @@ If there is time left, add some features proposed by the users such as:
 
 ## Links to the weekly reports
 
-No links yet...
+Week 1: http://blog.scribeui.org/gsoc2015/week1/index.html
 
 ## Additional links
 
