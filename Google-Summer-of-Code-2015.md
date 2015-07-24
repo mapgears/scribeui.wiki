@@ -64,6 +64,8 @@ Week 7: http://blog.scribeui.org/gsoc2015/week7/index.html
 
 Week 8: http://blog.scribeui.org/gsoc2015/week8/index.html
 
+Week 8: http://blog.scribeui.org/gsoc2015/week9/index.html
+
 ## Additional links
 
 [Scribe Blog](http://mapgears.github.io/scribe-blog/)
