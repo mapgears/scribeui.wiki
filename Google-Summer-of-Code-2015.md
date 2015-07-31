@@ -64,7 +64,9 @@ Week 7: http://blog.scribeui.org/gsoc2015/week7/index.html
 
 Week 8: http://blog.scribeui.org/gsoc2015/week8/index.html
 
-Week 8: http://blog.scribeui.org/gsoc2015/week9/index.html
+Week 9: http://blog.scribeui.org/gsoc2015/week9/index.html
+
+Week 10: http://blog.scribeui.org/gsoc2015/week10/index.html
 
 ## Additional links
 
