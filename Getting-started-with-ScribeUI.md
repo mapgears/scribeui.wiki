@@ -66,7 +66,7 @@ Press on **Open map** to open your new map. You should see a map of the world. O
 
 With your map open, you can now access the **Editor** tab, the second tab located in the upper left corner of your screen. In this interface, you will be able to modify the map:
 
-![Editor view](https://cloud.githubusercontent.com/assets/2997638/7818924/8c101706-03ac-11e5-890f-d1aab19dbef4.png)
+![Editor view](https://cloud.githubusercontent.com/assets/2997638/9281446/2becfe54-4293-11e5-8ae9-cd7f05961275.png)
 
 On the top left, there are two dropdown menus. In the first one, you have these options:
 
