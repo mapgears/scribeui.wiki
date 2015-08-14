@@ -29,7 +29,7 @@ You will now see your workspace in the dropdown menu where _default_ was written
 
 After you've logged in to your new workspace, you will see this:
 
-![Manager](https://cloud.githubusercontent.com/assets/2997638/7815185/ec6cbeb4-0394-11e5-8fc3-254c842396b3.png)
+![Manager](https://cloud.githubusercontent.com/assets/2997638/9281301/21612506-4292-11e5-96ba-455caf2eafc4.png)
 
 This is the **Manager** tab, where you will find and create the maps in your workspace. On the upper left corner of the screen, there are two other tabs, **Editor** and **Browse**. These tabs won't be useful without a map, so they will be described later. On the upper right corner of the screen, there is a dropdown menu with the workspace's name. To return to the login screen, press on your workspace's name then **Logout**. On the bottom right, there is a dropdown menu. This is the **Points of interest** dropdown, which will also be described after we have a map.
 
@@ -49,11 +49,11 @@ If you press on the **+** button at the bottom of the screen, two more options w
 
 When you're done, press on the **Create** button to create the map. It will now appear on the left part of the screen. Press on its thumbnail to show a preview and a few options:
 
-![Previewing a map](https://cloud.githubusercontent.com/assets/2997638/7815856/fa0c75a6-0398-11e5-8fca-2cdabd2c56f1.png)
+![Previewing a map](https://cloud.githubusercontent.com/assets/2997638/9281398/c881bb70-4292-11e5-9cf7-0b88d58b64df.png)
 
 Under the preview of the map, you will find seven options:
  * **Open map**: Opens the map in the right side of the screen, allows using the **Editor** and **Browse** tabs
- * **Export map**: Currently not implemented
+ * **Export map**: Export the map to a .zip file
  * **Delete map**: Deletes the map from the workspace
  * **Configure**: Use this to set a Git URL
  * **Pull**: Pulls the latest version of the configured project using Git
