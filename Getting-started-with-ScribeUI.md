@@ -3,8 +3,12 @@
 - [Before you start](#before-you-start)
 - [Creating your first workspace](#creating-your-first-workspace)
 - [The Manager](#the-manager)
-	- [Creating a map](#creating-a-map)
+    - [Creating a map](#creating-a-map)
+    - [Map export](#map-export)
+    - [Map import](#map-import)
 - [The Editor](#the-editor)
+    - [Debugging](#debugging)
+    - [Classify](#classify)
 - [The File Browser](#the-file-browser)
 
 ## Before you start
@@ -62,6 +66,21 @@ Under the preview of the map, you will find seven options:
 
 Press on **Open map** to open your new map. You should see a map of the world. On the bottom right of the screen, the **Points of interest** dropdown should now be usable. You can add a shortcut to your current view by pressing the **+** button in the dropdown, and remove the selected point of interest by pressing the **-** button.
 
+### Map export
+To export a map, select a map in the manager tab and press on the **Export Map** button. This popup will open:
+
+![Example](https://cloud.githubusercontent.com/assets/2997638/8852231/e7ca5b9a-3121-11e5-859c-dbebbf1c99e7.png)
+
+Pressing on Export will generate a .zip file containing the map files. You can use it as a way to backup your maps or to share them with other users.
+
+### Map import
+
+To import a map, go in the manager tab and press the **Import Map** button. This popup will open:
+
+![Example](https://cloud.githubusercontent.com/assets/2997638/8851763/79f4dd7c-311f-11e5-9b14-8ae38ce59eb8.png)
+
+You can choose a name for the map to be imported, select a .zip file and press import. While the file is uploading, the logs won't update and the status will stay on "In progress". It can take a long time if the map is large or if your connection is slow. Once the process is complete, you will see the map in the manager view.
+
 ## The Editor
 
 With your map open, you can now access the **Editor** tab, the second tab located in the upper left corner of your screen. In this interface, you will be able to modify the map:
@@ -80,6 +99,50 @@ On the top left, there are two dropdown menus. In the first one, you have these 
 * **ReadMe**: You can fill this file with useful information about the map.
 
 The second dropdown contains the layers in the map. The tool button next to it lets you change the order of the layers, as well as add or remove a layer.
+
+### Debugging
+
+ScribeUI has a debugging feature for when a mapfile can't be rendered by mapserver, or converted by Scribe.
+
+![Example](https://cloud.githubusercontent.com/assets/2997638/8210472/2da645ce-14e0-11e5-87c9-b1cb710e095e.png)
+
+When the map renders pink error tiles, an error message appears over it with a link to open the logs if they're not already open. In the logs, there are two links: one to the location of the error in the result mapfile, and one to the location of the error in the editor. These links are available only when the error returned by mapserver contains the line number.
+
+Sometimes the error can't be located in the editor, often because of the differences between the Scribe syntax and the regular mapfile syntax. When that happens, you should still be able to find it in the result tab.
+
+### Classify
+
+**Classify** is a new plugin that adds a button to automatically create classes from a set of data. To use it, start by opening a map. On the left side of the screen, you will find a **Classify** button:
+
+![Classify](https://cloud.githubusercontent.com/assets/2997638/9389906/99d397c8-473b-11e5-9bba-8d216e89cc7b.png)
+
+Clicking on it will make a new popup appear:
+
+![Classify Menu](https://cloud.githubusercontent.com/assets/2997638/9389976/262ee2cc-473c-11e5-866e-a5f149072d0a.png)
+
+* **Group/Layer** specifies in which group the classes should be added
+
+* **Data source** gives you a list of the data sources in the selected layer. Choose the one you want to use to make classes.
+
+* **Field** is the field to classify. The fields available are those found in the selected data source.
+
+* **Class type** is a choice between **Qualitative**, where all individual values have their own class, and **Quantitative**, where ranges of values have a class.
+
+* **Colors** defines the colors to use for the classes, if any. When clicking on **Choose**, this menu will appear:
+
+![Color menu](https://cloud.githubusercontent.com/assets/2997638/9390070/cde4ef02-473c-11e5-84bd-bc4df72d695f.png)
+
+To add a single color, choose one by clicking on the black square (if you use Chrome or Firefox), or enter its hexadecimal value. Click on the **Add** button located on the right to add it to the selected colors.
+
+To add a range of colors, choose the starting and last colors, as well as how many colors to generate, then click on **Add**.
+
+To remove a selected color, press on it in the **Selected colors** area and click on **Remove**. To move it, click on **Move left** or **Move right** and to remove all the selected colors, click on **Clear**. When you're done, press on **Confirm** in the bottom right of the popup.
+
+When you're done choosing colors, you will go back to the classify menu. To generate the classes, press on **Confirm** on the bottom right.
+
+Here is an example of the kind of classes you can generate using this feature:
+
+![Map](https://cloud.githubusercontent.com/assets/2997638/9390262/110354bc-473e-11e5-8644-039a055a65fd.png)
 
 ## The File Browser
 
