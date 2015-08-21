@@ -72,6 +72,8 @@ Week 11: http://blog.scribeui.org/gsoc2015/week11/index.html
 
 Week 12: http://blog.scribeui.org/gsoc2015/week12/index.html
 
+Week 13: http://blog.scribeui.org/gsoc2015/week13/index.html
+
 ## Additional links
 
 [Scribe Blog](http://mapgears.github.io/scribe-blog/)
